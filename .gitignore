@@ -1,0 +1,14 @@
+/target
+/installer/Output
+*.exe
+*.mp4
+*.log
+*.bin
+/lumen-github
+README.de.md.orig
+lumen.toml
+lumen-ui.toml
+lumen-creations.toml
+lumen-status.txt
+scan-report.txt
+github-publish.ps1

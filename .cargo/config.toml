@@ -1,0 +1,4 @@
+# Laufzeitbibliothek fest in die .exe einbauen: lumen startet so auf jedem
+# Windows 10/11 (64 Bit), ohne dass das Visual C++ Redistributable installiert sein muss.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]
