@@ -1,0 +1,206 @@
+# lumen – Deutsch
+tray.tooltip = lumen – RGB-Beleuchtungssteuerung
+tray.open = lumen öffnen
+tray.effect = Effekt
+tray.color = Farbe
+tray.brightness = Helligkeit
+tray.speed = Geschwindigkeit
+tray.autostart = Beim Windows-Start ausführen
+tray.config = Konfigurationsdatei bearbeiten…
+tray.log = Protokoll anzeigen…
+tray.admin = Mit Administratorrechten neu starten
+tray.quit = lumen beenden
+
+speed.slow = Langsam
+speed.normal = Normal
+speed.fast = Schnell
+
+color.pink = Pink
+color.white = Weiß
+color.red = Rot
+color.orange = Orange
+color.yellow = Gelb
+color.green = Grün
+color.cyan = Cyan
+color.blue = Blau
+color.purple = Lila
+
+eff.stripes.name = Streifenwelle
+eff.stripes.desc = Licht an, Licht aus: Streifen ziehen als Welle durch
+eff.theme_wave.name = Theme-Welle
+eff.theme_wave.desc = Die Farben eines Themes fließen über alle LEDs
+eff.rainbow_wave.name = Regenbogenwelle
+eff.rainbow_wave.desc = Ein klassischer Regenbogen in Bewegung
+eff.comet.name = Komet
+eff.comet.desc = Ein Lichtpunkt mit leuchtendem Schweif
+eff.ambience.name = Screen Ambience
+eff.ambience.desc = Übernimmt die Farben deines Bildschirms in Echtzeit
+eff.twinkle.name = Sternenlicht
+eff.twinkle.desc = Einzelne LEDs funkeln zufällig auf
+eff.breathing.name = Atmen
+eff.breathing.desc = Sanftes Ein- und Ausblenden
+eff.spectrum.name = Farbwechsel
+eff.spectrum.desc = Alle LEDs durchlaufen gemeinsam das Farbspektrum
+eff.gradient.name = Farbverlauf
+eff.gradient.desc = Ein ruhiger Übergang zwischen zwei Farben
+eff.static.name = Statisch
+eff.static.desc = Eine einzelne, feste Farbe
+eff.off.name = Aus
+eff.off.desc = Alle LEDs ausgeschaltet
+eff.custom.desc = Dein eigener Effekt aus dem LED-Studio
+
+cat.all = Alle
+cat.waves = Wellen
+cat.ambient = Ambient
+cat.classic = Klassisch
+cat.custom = Eigene
+
+theme.neon_tokyo.desc = Magenta, Violett und Cyan bei Nacht
+theme.sakura.desc = Kirschblüten in Rosa und Weiß
+theme.mecha.desc = Violette Panzerung mit giftgrünen Akzenten
+theme.flame.desc = Glühendes Rot, Orange und Gold
+theme.water.desc = Von tiefem Blau bis zur Gischt
+theme.thunder.desc = Gelbe Blitze und helle Funken
+theme.kitsune.desc = Fuchsfeuer in Orange, Weiß und Rot
+theme.shinigami.desc = Blutrot im Dunkeln
+theme.galaxy.desc = Nebel in Indigo, Violett und Pink
+theme.vaporwave.desc = Pastell-Neon direkt aus den 80ern
+theme.aurora.desc = Nordlicht in Grün, Türkis und Lila
+theme.matsuri.desc = Sommerfest: Laternenrot, Gold und Indigo
+theme.lofi.desc = Gemütliches Lila mit pinkem Schimmer
+theme.cyber.desc = Grelles Gelb, Cyan und Signalrot
+theme.candy.desc = Zuckersüße Pastellfarben
+theme.dragonfire.desc = Orange Glut mit blauem Kern
+theme.midnight.desc = Wellen in tiefem Marineblau
+
+nav.home = Entdecken
+nav.effects = Effekte
+nav.themes = Themes
+nav.studio = LED-Studio
+nav.devices = Geräte
+nav.appearance = Darstellung
+nav.settings = Einstellungen
+
+status.not_running = Dienst nicht aktiv
+status.ram = Dienst: {} MB RAM
+status.running = Dienst aktiv
+status.admin = Administrator
+status.limited = Eingeschränkte Rechte
+
+banner.ram = lumen läuft im Hintergrund und benötigt nur {} MB Arbeitsspeicher. Dieses Fenster kann jederzeit geschlossen werden.
+banner.default = Schlanke RGB-Steuerung. Beim Schließen dieses Fensters läuft der Dienst weiter.
+
+home.active = AKTUELL AKTIV
+home.popular = Beliebte Effekte
+home.themes = Themes
+home.all = Alle anzeigen
+label.theme = Theme: {}
+label.by = von lumen
+
+params.title = Anpassen: {}
+p.color = Farbe
+p.theme = Theme
+p.use_theme = Theme-Farben verwenden
+p.from = Von
+p.to = Nach
+p.speed = Geschwindigkeit
+p.width = Wellenlänge
+p.bands = Anzahl Streifen
+p.duty = Leuchtanteil
+p.softness = Kantenweichheit
+p.density = Dichte
+p.tail = Schweiflänge
+p.saturation = Farbintensität
+
+themes.desc = Farbpaletten für Streifenwelle, Theme-Welle, Sternenlicht, Komet und eigene Effekte. Ein Klick wendet das Theme an.
+
+dev.none = Keine aktiven Geräte.
+dev.not_running = Der lumen-Dienst läuft nicht. Starte lumen.exe ohne --ui.
+dev.leds = {} LEDs
+dev.openrgb.title = Weitere Geräte mit OpenRGB
+dev.openrgb.desc = Über OpenRGB steuert lumen rund 1.000 weitere Geräte (ASUS, MSI, Corsair, Razer, Logitech, Arbeitsspeicher, Grafikkarten …). Einfach OpenRGB installieren – lumen startet es unsichtbar im Hintergrund und übernimmt die Geräte automatisch.
+dev.openrgb.link = OpenRGB herunterladen
+dev.gb.title = Gigabyte-ARGB-Anschlüsse
+dev.gb.desc = ARGB-LEDs können ihre Anzahl nicht zurückmelden. Standard sind 120. Für saubere Wellen-Effekte die tatsächliche Anzahl eintragen (0 = nichts angeschlossen).
+dev.order = Farbreihenfolge
+dev.order.desc = lumen liest die Farbreihenfolge aus dem Controller. Nur bei falschen Farben manuell festlegen.
+dev.auto = Automatisch
+dev.rescan = Geräte erneut suchen
+
+set.language = Sprache
+set.language.desc = Ändert die Sprache des Fensters und des Infobereich-Menüs.
+set.fps = Bildrate
+set.autostart = Beim Windows-Start ausführen
+set.autostart.desc = lumen bei der Anmeldung im Hintergrund starten
+set.admin = RGB-Arbeitsspeicher benötigt Administratorrechte. Nutze dafür im Infobereich-Menü „Mit Administratorrechten neu starten“.
+
+bar.speed = Tempo
+bar.on = AN
+bar.off = AUS
+
+splash.1 = Engine wird gestartet
+splash.2 = Themes werden geladen
+splash.3 = Effekte werden vorbereitet
+loading.title = Geräte werden gesucht
+
+studio.desc = Baue eigene Lichteffekte aus Ebenen. Jede Ebene hat ihren eigenen Effekt, Bereich und Mischmodus.
+studio.new = Neuer Effekt
+studio.duplicate = Duplizieren
+studio.delete = Löschen
+studio.name = Name
+studio.layers = Ebenen
+studio.add_layer = Ebene hinzufügen
+studio.layer = Ebene {}
+studio.base = Basiseffekt
+studio.blend = Mischmodus
+studio.opacity = Deckkraft
+studio.range = Bereich
+studio.reverse = Richtung umkehren
+studio.enabled = Aktiv
+studio.apply = Anwenden
+studio.applied = Aktiv
+studio.empty = Noch keine eigenen Effekte. Mit „Neuer Effekt“ geht es los.
+studio.default_name = Mein Effekt
+studio.copy = Kopie
+studio.up = Nach oben
+studio.down = Nach unten
+studio.remove = Ebene entfernen
+blend.normal = Überdecken
+blend.add = Addieren
+blend.lighten = Aufhellen
+blend.multiply = Multiplizieren
+
+ap.skin = Farbschema
+ap.accent1 = Primäre Akzentfarbe
+ap.accent2 = Sekundäre Akzentfarbe
+ap.radius = Eckenradius
+ap.zoom = Skalierung
+ap.compact = Kompakte Seitenleiste
+ap.banner = Hinweisbanner anzeigen
+ap.anim = Animierte Vorschauen
+ap.splash = Startbildschirm anzeigen
+ap.reset = Auf Standard zurücksetzen
+ap.preview = Vorschau
+skin.midnight = Mitternacht
+skin.amoled = AMOLED-Schwarz
+skin.graphite = Graphit
+skin.ocean = Tiefsee
+skin.light = Hell
+
+dev.control = Von lumen steuern
+dev.paused = Pausiert – {} ist aktiv
+dev.excluded.title = Ausgeschlossene Geräte
+dev.excluded.desc = lumen und das mitgestartete OpenRGB lassen diese Geräte vollständig in Ruhe.
+dev.enable = Wieder aktivieren
+apps.title = Andere RGB-Programme
+apps.desc = Läuft eines dieser Programme, überlässt lumen ihm die passenden Geräte automatisch, damit sich nichts gegenseitig stört.
+apps.running = läuft
+apps.custom = Eigenes Programm
+apps.process = Prozessname, z. B. NGenuity2.exe
+apps.devices = Geräte (Teil des Namens, leer = alle)
+apps.add = Hinzufügen
+apps.all = alle Geräte
+apps.remove = Entfernen
+intro.devices = {} Geräte verbunden
+intro.ready = Bereit
+ap.sound = Startsound abspielen

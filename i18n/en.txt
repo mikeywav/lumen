@@ -1,0 +1,206 @@
+# lumen – English (reference language, all keys)
+tray.tooltip = lumen – RGB lighting control
+tray.open = Open lumen
+tray.effect = Effect
+tray.color = Color
+tray.brightness = Brightness
+tray.speed = Speed
+tray.autostart = Run at Windows startup
+tray.config = Edit configuration file…
+tray.log = Show log…
+tray.admin = Restart with administrator rights
+tray.quit = Quit lumen
+
+speed.slow = Slow
+speed.normal = Normal
+speed.fast = Fast
+
+color.pink = Pink
+color.white = White
+color.red = Red
+color.orange = Orange
+color.yellow = Yellow
+color.green = Green
+color.cyan = Cyan
+color.blue = Blue
+color.purple = Purple
+
+eff.stripes.name = Stripe Wave
+eff.stripes.desc = Light on, light off: stripes travel across as a wave
+eff.theme_wave.name = Theme Wave
+eff.theme_wave.desc = The colors of a theme flow across all LEDs
+eff.rainbow_wave.name = Rainbow Wave
+eff.rainbow_wave.desc = A classic rainbow in motion
+eff.comet.name = Comet
+eff.comet.desc = A point of light with a glowing tail
+eff.ambience.name = Screen Ambience
+eff.ambience.desc = Mirrors the colors of your screen in real time
+eff.twinkle.name = Starlight
+eff.twinkle.desc = Individual LEDs sparkle at random
+eff.breathing.name = Breathing
+eff.breathing.desc = Gentle fade in and out
+eff.spectrum.name = Color Cycle
+eff.spectrum.desc = All LEDs move through the spectrum together
+eff.gradient.name = Gradient
+eff.gradient.desc = A calm blend between two colors
+eff.static.name = Static
+eff.static.desc = A single solid color
+eff.off.name = Off
+eff.off.desc = All LEDs off
+eff.custom.desc = Your own effect from the LED Studio
+
+cat.all = All
+cat.waves = Waves
+cat.ambient = Ambient
+cat.classic = Classic
+cat.custom = Custom
+
+theme.neon_tokyo.desc = Magenta, violet and cyan at night
+theme.sakura.desc = Cherry blossoms in pink and white
+theme.mecha.desc = Violet armor with toxic green accents
+theme.flame.desc = Glowing red, orange and gold
+theme.water.desc = From deep blue to sea spray
+theme.thunder.desc = Yellow lightning and bright sparks
+theme.kitsune.desc = Fox fire in orange, white and red
+theme.shinigami.desc = Blood red in the dark
+theme.galaxy.desc = Nebulae in indigo, violet and pink
+theme.vaporwave.desc = Pastel neon straight from the 80s
+theme.aurora.desc = Northern lights in green, teal and purple
+theme.matsuri.desc = Summer festival: lantern red, gold, indigo
+theme.lofi.desc = Cozy purple with a pink glow
+theme.cyber.desc = Harsh yellow, cyan and signal red
+theme.candy.desc = Sugar-sweet pastel colors
+theme.dragonfire.desc = Orange embers with a blue core
+theme.midnight.desc = Deep navy waves
+
+nav.home = Discover
+nav.effects = Effects
+nav.themes = Themes
+nav.studio = LED Studio
+nav.devices = Devices
+nav.appearance = Appearance
+nav.settings = Settings
+
+status.not_running = Service not running
+status.ram = Service: {} MB RAM
+status.running = Service running
+status.admin = Administrator
+status.limited = Limited rights
+
+banner.ram = lumen runs in the background using only {} MB of memory. You can close this window at any time.
+banner.default = Lightweight RGB control. Closing this window keeps the service running.
+
+home.active = NOW ACTIVE
+home.popular = Popular effects
+home.themes = Themes
+home.all = Show all
+label.theme = Theme: {}
+label.by = by lumen
+
+params.title = Customize: {}
+p.color = Color
+p.theme = Theme
+p.use_theme = Use theme colors
+p.from = From
+p.to = To
+p.speed = Speed
+p.width = Wavelength
+p.bands = Number of stripes
+p.duty = Light share
+p.softness = Edge softness
+p.density = Density
+p.tail = Tail length
+p.saturation = Color intensity
+
+themes.desc = Color palettes for Stripe Wave, Theme Wave, Starlight, Comet and your own effects. Click to apply.
+
+dev.none = No active devices.
+dev.not_running = The lumen service is not running. Start lumen.exe without --ui.
+dev.leds = {} LEDs
+dev.openrgb.title = More devices with OpenRGB
+dev.openrgb.desc = Through OpenRGB, lumen controls around 1,000 additional devices (ASUS, MSI, Corsair, Razer, Logitech, memory, graphics cards …). Simply install OpenRGB – lumen starts it invisibly in the background and takes over its devices automatically.
+dev.openrgb.link = Download OpenRGB
+dev.gb.title = Gigabyte ARGB headers
+dev.gb.desc = ARGB LEDs cannot report how many of them are connected. The default is 120. Enter the real number for clean wave effects (0 = nothing connected).
+dev.order = Color order
+dev.order.desc = lumen reads the color order from the controller. Only set it manually if colors look wrong.
+dev.auto = Automatic
+dev.rescan = Scan for devices again
+
+set.language = Language
+set.language.desc = Changes the language of the window and the tray menu.
+set.fps = Frame rate
+set.autostart = Run at Windows startup
+set.autostart.desc = Start lumen in the background when you sign in
+set.admin = Memory RGB requires administrator rights. Use "Restart with administrator rights" in the tray menu.
+
+bar.speed = Speed
+bar.on = ON
+bar.off = OFF
+
+splash.1 = Starting engine
+splash.2 = Loading themes
+splash.3 = Preparing effects
+loading.title = Searching for devices
+
+studio.desc = Build your own lighting effects from layers. Each layer has its own effect, range and blend mode.
+studio.new = New effect
+studio.duplicate = Duplicate
+studio.delete = Delete
+studio.name = Name
+studio.layers = Layers
+studio.add_layer = Add layer
+studio.layer = Layer {}
+studio.base = Base effect
+studio.blend = Blend mode
+studio.opacity = Opacity
+studio.range = Range
+studio.reverse = Reverse direction
+studio.enabled = Enabled
+studio.apply = Apply
+studio.applied = Active
+studio.empty = No custom effects yet. Click "New effect" to get started.
+studio.default_name = My effect
+studio.copy = copy
+studio.up = Move up
+studio.down = Move down
+studio.remove = Remove layer
+blend.normal = Cover
+blend.add = Add
+blend.lighten = Lighten
+blend.multiply = Multiply
+
+ap.skin = Color scheme
+ap.accent1 = Primary accent
+ap.accent2 = Secondary accent
+ap.radius = Corner radius
+ap.zoom = Interface scale
+ap.compact = Compact sidebar
+ap.banner = Show info banner
+ap.anim = Animated previews
+ap.splash = Show splash screen
+ap.reset = Reset to defaults
+ap.preview = Preview
+skin.midnight = Midnight
+skin.amoled = AMOLED Black
+skin.graphite = Graphite
+skin.ocean = Deep Ocean
+skin.light = Light
+
+dev.control = Controlled by lumen
+dev.paused = Paused – {} is active
+dev.excluded.title = Excluded devices
+dev.excluded.desc = lumen and the OpenRGB instance it starts leave these devices completely alone.
+dev.enable = Enable again
+apps.title = Other RGB software
+apps.desc = While one of these programs is running, lumen automatically hands it the matching devices so nothing conflicts.
+apps.running = running
+apps.custom = Custom program
+apps.process = Process name, e.g. NGenuity2.exe
+apps.devices = Devices (part of the name, empty = all)
+apps.add = Add
+apps.all = all devices
+apps.remove = Remove
+intro.devices = {} devices connected
+intro.ready = Ready
+ap.sound = Play startup sound
